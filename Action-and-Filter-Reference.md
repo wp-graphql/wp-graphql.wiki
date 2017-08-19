@@ -39,6 +39,19 @@ do_action( 'graphql_process_http_request' );
 do_action( 'graphql_process_http_request_response', $response, $graphql_results );
 ```
 
+## `graphql_generate_schema`
+```php
+/**
+* Fires before schema is generated, allowing for potential blacklisting/whitelisting.
+* 
+* @param $request string
+* @param $operation_name string
+* @param $variables string
+* @param $app_context WPGraphQL\AppContext
+*/
+do_action( 'graphql_generate_schema', $request, $operation_name, $variables, $app_context );
+```
+
 ## `do_graphql_request`
 ```php
 /**
