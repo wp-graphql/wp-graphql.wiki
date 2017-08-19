@@ -9,4 +9,5 @@
 * @param \WP_Post_Type $post_type_object The Post Type Object for the type of post being mutated
 * @param string        $mutation_name    The name of the mutation (ex: create, update, delete)
 */
-do_action( 'graphql_media_item_mutation_update_additional_data', $media_item_id, $input, $post_type_object, $mutation_name );```
+do_action( 'graphql_media_item_mutation_update_additional_data', $media_item_id, $input, $post_type_object, $mutation_name );
+```
