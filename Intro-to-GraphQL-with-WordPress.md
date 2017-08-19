@@ -22,9 +22,11 @@ Define the string to use for the key in the JSON response.
 
 #### Variables
 
-#### Cursors
+Substitute values in queries
 
-#### Edges
+#### Cursor
+
+Position within collection of nodes.
 
 ## Anatomy of a `wp-graphql` Query
 [[https://github.com/wp-graphql/wp-graphql/blob/develop/img/anatomy-of-request.png|alt=example graphql query string]]
