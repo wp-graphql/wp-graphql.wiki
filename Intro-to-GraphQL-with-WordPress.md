@@ -25,3 +25,8 @@ Define the string to use for the key in the JSON response.
 #### Cursors
 
 #### Edges
+
+## Anatomy of a `wp-graphql` Query
+
+
+
