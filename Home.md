@@ -1,5 +1,7 @@
 ### WP-GraphQL lets developers write powerful, compound queries to return JSON or save data similar to the WP REST API using a single HTTP request.
 
+[[https://github.com/wp-graphql/wp-graphql/blob/develop/img/wp-example-web.png|alt=example graphql node map]]
+
 ##### Reduce..
 * **HTTP Requests** - Multiple queries, single request.
 * **Response Size** - Only the fields you ask for.
