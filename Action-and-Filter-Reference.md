@@ -11,3 +11,11 @@
 */
 do_action( 'graphql_media_item_mutation_update_additional_data', $media_item_id, $input, $post_type_object, $mutation_name );
 ```
+
+```php
+/**
+* This action can be hooked to to enable various debug tools,
+* such as enableValidation from the GraphQL Config.
+*/
+do_action( 'graphql_process_http_request' );
+```
