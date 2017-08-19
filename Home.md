@@ -8,7 +8,7 @@
 * **HTTP Requests** - Multiple queries, single request.
 * **Response Size** - Only the fields you ask for.
 * **Endpoint Bloat** - Fewer similar feature endpoints and versions.
-* **Documentation** - GraphQL is self-documenting.
+* **External Documentation** - GraphQL is self-documenting.
 
 ##### Ok tell me more
 * This is _another_ API for returning JSON from WordPress, unrelated to the core WP REST API.
