@@ -1,4 +1,4 @@
-### Add Custom Field to Root Schema
+### Add Custom Field to Core `WP_Post` Schema (i.e. Post Meta)
 
 Four attributes are used to add a field
 * A `slug` for the field (key in the `$fields` array)
@@ -21,7 +21,7 @@ add_action( 'graphql_root_queries', function( $fields ) {
 } );
 ```
 
-### Expose Custom Post Type for GraphQL Query
+### Add Custom Post Type for GraphQL Query
 
 When adding a Custom Post Type, three attributes are used to expose the Object to `wp-graphql`.
 * `show_in_graphql` - boolean
