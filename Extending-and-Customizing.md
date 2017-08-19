@@ -1,5 +1,7 @@
 The plugin exposes all of the Core resources and fields, but you can append additional data to existing objects as well as expose Custom Post Types and Taxonomies.
 
+By default all custom objects are opt-in, similar to `show_in_rest` for the WP-API.
+
 ### Add Custom Field to Core `WP_Post` Schema (i.e. Post Meta)
 
 Four attributes are used to add a field
