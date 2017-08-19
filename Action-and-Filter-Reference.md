@@ -64,6 +64,22 @@ do_action( 'graphql_generate_schema', $request, $operation_name, $variables, $ap
 do_action( 'do_graphql_request', $request, $operation_name, $variables );
 ```
 
+## `graphql_execute`
+```php
+/**
+* Run an action. This is a good place for debug tools to hook in to log things, etc.
+*
+* @since 0.0.4
+*
+* @param array      $result         The result of your GraphQL request
+* @param            Schema          object $schema The schema object for the root request
+* @param string     $operation_name The name of the operation
+* @param string     $request        The request that GraphQL executed
+* @param array|null $variables      Variables to passed to your GraphQL query
+*/
+do_action( 'graphql_execute', $result, $schema, $operation_name, $request, $variables );
+```
+
 ## `graphql_post_object_mutation_update_additional_data`
 ```php
 /**
@@ -118,5 +134,4 @@ do_action( "graphql_update_{$taxonomy->name}", $existing_term->term_id, $args, $
 */
 do_action( "graphql_insert_{$post_type_object->name}", $post_id, $post_args, $mutation_name );
 ```
-
 
