@@ -10,12 +10,11 @@ Four attributes are used to add a field
 
 ```php
 add_action( 'graphql_root_queries', function( $fields ) {
-	$fields['wordCampRocks'] = [
+	$fields['social_stats'] = [
 		'type' => \WPGraphQL\Types::string(),
-		'description' => __( 'An example field showing how to add 
-                                to the root schema', 'wp-graphql-publishers' ),
-		'resolve' => function() {
-			return 'Yes, it does';
+		'description' => __( 'A JSON string containing share counts from FB, Twitter, etc' ),
+		'resolve' => function( \WP_Post $post ) {
+			return get_post_meta( $post->id, 'social_stats', true );
 		},
 	];
 
@@ -23,13 +22,14 @@ add_action( 'graphql_root_queries', function( $fields ) {
 } );
 ```
 
-### Add Custom Post Type for GraphQL Query
+### Expose Custom Post Type or Custom Taxonomy to GraphQL Query
 
 When adding a Custom Post Type, three attributes are used to expose the Object to `wp-graphql`.
 * `show_in_graphql` - boolean
 * `graphql_single_name` - string
 * `graphql_plural_name` - string
 
+##### Post Type
 ```php
 add_action( 'init', function() {
 	register_post_type( 'book', [
@@ -43,7 +43,7 @@ add_action( 'init', function() {
 } );
 ```
 
-### Add Custom Taxonomy
+##### Taxonomy
 ```php
 add_action( 'init', function() {
 	register_taxonomy( 'genre', 'book', [
