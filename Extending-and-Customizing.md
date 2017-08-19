@@ -22,6 +22,34 @@ add_action( 'graphql_root_queries', function( $fields ) {
 } );
 ```
 
+##### Mutation Support
+
+First add the field as described above and then:
+1. Register input field with schema
+1. Register a callback for writing data
+
+```php
+add_action( 'graphql_post_object_mutation_input_fields', function( $fields, \WP_Post_Type $post_type_object ) {
+	if ( 'post' === $post_type_object->name ) {
+		$fields['social_stats'] = [
+			'type'        => \WPGraphQL\Types::string(),
+			'description' => __( 'Mutation for writing social stats to database', 'wp-graphql-publishers' ),
+		];
+	}
+	return $fields;
+}, 10, 2 );
+```
+
+```php
+add_action( 'graphql_post_object_mutation_update_additional_data', 'prefix_update_price', 10, 3 );
+
+function prefix_update_price( $post_id, $input, \WP_Post_Type $post_type_object ) {
+	if ( 'post' === $post_type_object->name && ! empty( $input['social_stats'] ) ) {
+		update_post_meta( $post_id, 'social_stats', $input['social_stats'] );
+	}
+}
+```
+
 ### Expose Custom Post Type or Custom Taxonomy to GraphQL Query
 
 When adding a Custom Post Type, three attributes are used to expose the Object to `wp-graphql`.
