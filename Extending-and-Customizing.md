@@ -15,6 +15,12 @@ add_action( 'graphql_root_queries', function( $fields ) {
 ```
 
 ### Expose Custom Post Type for GraphQL Query
+
+When adding a Custom Post Type, 3 attributes are used to expose the Object to `wp-graphql`.
+* `show_in_graphql` - boolean
+* `graphql_single_name` - string
+* `graphql_plural_name` - string
+
 ```php
 add_action( 'init', function() {
 	register_post_type( 'book', [
