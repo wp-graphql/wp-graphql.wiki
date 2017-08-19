@@ -1,1 +1,1 @@
-[www.wpgraphql.com](http://wpgraphql.com)
+For more see: [www.wpgraphql.com](http://wpgraphql.com)
