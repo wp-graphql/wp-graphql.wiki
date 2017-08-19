@@ -14,3 +14,8 @@
 * This is _another_ API for returning JSON from WordPress, unrelated to the core WP REST API.
 * WP-GraphQL wraps Core APIs like `WP_Query` so caching, filters and defaults are retained.
 * Powerful developer tools that autocomplete queries and syntax.
+
+## Getting Started
+
+### [GraphQL: Queries and Mutations](http://graphql.org/learn/queries/)
+### [GraphQL: Pagination and Edges](http://graphql.org/learn/pagination/)
