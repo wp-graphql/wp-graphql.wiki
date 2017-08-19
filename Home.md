@@ -1,0 +1,12 @@
+### WP-GraphQL lets developers write powerful, compound queries to return JSON or save data similar to the WP REST API using a single HTTP request.
+
+##### Reduce..
+* **HTTP Requests** - Multiple queries, single request.
+* **Response Size** - Only the fields you ask for.
+* **Endpoint Bloat** - Fewer similar feature endpoints and versions.
+* **Documentation** - GraphQL is self-documenting.
+
+##### Ok tell me more
+* This is _another_ API for returning JSON from WordPress, unrelated to the core WP REST API.
+* WP-GraphQL wraps Core APIs like `WP_Query` so caching, filters and defaults are retained.
+* Powerful developer tools that autocomplete queries and syntax.
