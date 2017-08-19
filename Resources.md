@@ -6,6 +6,9 @@
 # Articles
 
 # Slack Community
+[https://wp-graphql.slack.com](https://wp-graphql.slack.com) 
+For an invite, try here: [Slack Inviter](https://slackin-dsxwfpqeja.now.sh/) or send an email to [info@wpgraphql.com](mailto:info@wpgraphql.com) requesting an invite.
 
 # Website
+[www.wpgraphql.com](https://www.wpgraphql.com)
 
