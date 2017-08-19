@@ -22,7 +22,7 @@ add_action( 'graphql_root_queries', function( $fields ) {
 } );
 ```
 
-##### Mutation Support
+##### Mutation Support (aka write support)
 
 First add the field as described above and then:
 1. Register input field with schema
