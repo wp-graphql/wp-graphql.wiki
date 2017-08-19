@@ -27,6 +27,7 @@ Define the string to use for the key in the JSON response.
 #### Edges
 
 ## Anatomy of a `wp-graphql` Query
+[[https://github.com/wp-graphql/wp-graphql/blob/develop/img/anatomy-of-request.png|alt=example graphql query string]]
 
 
 
