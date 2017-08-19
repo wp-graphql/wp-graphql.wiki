@@ -19,3 +19,15 @@ do_action( 'graphql_media_item_mutation_update_additional_data', $media_item_id,
 */
 do_action( 'graphql_process_http_request' );
 ```
+
+```php
+/**
+* Run an action after the HTTP Response is ready to be sent back. This might be a good place for tools
+* to hook in to track metrics, such as how long the process took from `graphql_process_http_request`
+* to here, etc.
+*
+* @param $response array
+* @param $graphql_results array
+*/
+do_action( 'graphql_process_http_request_response', $response, $graphql_results );
+```
