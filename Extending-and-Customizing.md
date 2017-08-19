@@ -10,6 +10,7 @@ add_action( 'graphql_root_queries', function( $fields ) {
 			return 'Yes, it does';
 		},
 	];
+
 	return $fields;
 } );
 ```
