@@ -1,4 +1,22 @@
 # Actions
+## `graphql_root_query`
+```php
+/**
+* Run an action when the RootQuery is being generated
+*/
+do_action( 'graphql_root_query' );
+```
+
+## `graphql_process_http_request`
+```php
+/**
+* This action can be hooked to to enable various debug tools,
+* such as enableValidation from the GraphQL Config.
+*/
+do_action( 'graphql_process_http_request' );
+```
+
+## `graphql_media_item_mutation_update_additional_data`
 ```php
 /**
 * Run an action after the additional data has been updated. This is a great spot to hook into to
@@ -12,14 +30,7 @@
 do_action( 'graphql_media_item_mutation_update_additional_data', $media_item_id, $input, $post_type_object, $mutation_name );
 ```
 
-```php
-/**
-* This action can be hooked to to enable various debug tools,
-* such as enableValidation from the GraphQL Config.
-*/
-do_action( 'graphql_process_http_request' );
-```
-
+## `
 ```php
 /**
 * Run an action after the HTTP Response is ready to be sent back. This might be a good place for tools
@@ -30,4 +41,29 @@ do_action( 'graphql_process_http_request' );
 * @param $graphql_results array
 */
 do_action( 'graphql_process_http_request_response', $response, $graphql_results );
+```
+
+```php
+/**
+* Run an action after the additional data has been updated. This is a great spot to hook into to
+* update additional data related to postObjects, such as setting relationships, updating additional postmeta,
+* or sending emails to Kevin. . .whatever you need to do with the postObject.
+*
+* @param int           $new_post_id      The ID of the postObject being mutated
+* @param array         $input            The input for the mutation
+* @param \WP_Post_Type $post_type_object The Post Type Object for the type of post being mutated
+* @param string        $mutation_name    The name of the mutation (ex: create, update, delete)
+*/
+do_action( 'graphql_post_object_mutation_update_additional_data', $new_post_id, $input, $post_type_object, $mutation_name );
+```
+
+```php
+/**
+* Fires an action when a term is updated via a GraphQL Mutation
+*
+* @param int $term_id The ID of the term object that was mutated
+* @param array $args The args used to update the term
+* @param string $mutation_name The name of the mutation being performed (create, update, delete, etc)
+*/
+do_action( "graphql_update_{$taxonomy->name}", $existing_term->term_id, $args, $mutation_name );
 ```
