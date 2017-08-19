@@ -30,7 +30,7 @@ do_action( 'graphql_process_http_request' );
 do_action( 'graphql_media_item_mutation_update_additional_data', $media_item_id, $input, $post_type_object, $mutation_name );
 ```
 
-## `
+## `graphql_process_http_request_response`
 ```php
 /**
 * Run an action after the HTTP Response is ready to be sent back. This might be a good place for tools
@@ -43,6 +43,7 @@ do_action( 'graphql_media_item_mutation_update_additional_data', $media_item_id,
 do_action( 'graphql_process_http_request_response', $response, $graphql_results );
 ```
 
+## `graphql_post_object_mutation_update_additional_data`
 ```php
 /**
 * Run an action after the additional data has been updated. This is a great spot to hook into to
@@ -57,6 +58,7 @@ do_action( 'graphql_process_http_request_response', $response, $graphql_results 
 do_action( 'graphql_post_object_mutation_update_additional_data', $new_post_id, $input, $post_type_object, $mutation_name );
 ```
 
+## `graphql_update_{$taxonomy->name}`
 ```php
 /**
 * Fires an action when a term is updated via a GraphQL Mutation
