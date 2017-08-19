@@ -1,3 +1,5 @@
+The plugin exposes all of the Core resources and fields, but you can append additional data to existing objects as well as expose Custom Post Types and Taxonomies.
+
 ### Add Custom Field to Core `WP_Post` Schema (i.e. Post Meta)
 
 Four attributes are used to add a field
@@ -38,5 +40,19 @@ add_action( 'init', function() {
 		'graphql_single_name' => 'book',
 		'graphql_plural_name' => 'books',
 	] );
+} );
+```
+
+### Add Custom Taxonomy
+```php
+add_action( 'init', function() {
+	register_taxonomy( 'genre', 'book', [
+		'label' => __( 'Genre' ),
+		'public' => true,
+		'show_in_graphql' => true,
+		'graphql_single_name' => 'genre',
+		'graphql_plural_name' => 'genres',
+		'hierarchical' => true,
+	]);
 } );
 ```
