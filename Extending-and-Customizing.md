@@ -1,5 +1,11 @@
 ### Add Custom Field to Root Schema
 
+Four attributes are used to add a field
+* A `slug` for the field (key in the `$fields` array)
+* A `type` indicating data type
+* A `description` for the auto-documenting functionality in `wp-graphql`
+* A `resolve` containing a callable method (the current node object is available as the method parameter).
+
 ```php
 add_action( 'graphql_root_queries', function( $fields ) {
 	$fields['wordCampRocks'] = [
