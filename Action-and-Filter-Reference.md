@@ -1,4 +1,14 @@
 # Actions
+
+```php
+/**
+* Fire off init action
+*
+* @param WPGraphQL $instance The instance of the WPGraphQL class
+*/
+do_action( 'graphql_init', self::$instance );
+```
+
 ## `graphql_root_query`
 ```php
 /**
