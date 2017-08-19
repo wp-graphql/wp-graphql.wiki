@@ -1,5 +1,5 @@
 # Actions
-
+## `graphql_init`
 ```php
 /**
 * Fire off init action
