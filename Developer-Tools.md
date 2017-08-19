@@ -1,6 +1,6 @@
 ## Developer Tools
 
-GraphQL has a powerful IDE for composing queries called GraphiQL.
+GraphQL has a powerful IDE for composing queries called [GraphiQL](https://github.com/graphql/graphiql).
 
 Check out the
 * [WordPress plugin](https://github.com/wp-graphql/wp-graphiql)
