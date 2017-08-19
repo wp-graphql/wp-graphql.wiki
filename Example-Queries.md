@@ -1,4 +1,3 @@
-## Example Queries
 Here's some example queries to get you going with experimenting. You can simply copy and paste these into the GraphiQL 
 query inspector and you'll receive a response of data in the same shape as the request. There's also a video walkthrough 
 of GraphQL queries using WPGraphQL here: 
