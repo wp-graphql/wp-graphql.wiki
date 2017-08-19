@@ -39,6 +39,17 @@ do_action( 'graphql_process_http_request' );
 do_action( 'graphql_process_http_request_response', $response, $graphql_results );
 ```
 
+## `graphql_wp_object_type`
+```php
+/**
+* Run an action when the WPObjectType is instantiating
+*
+* @param array $config Array of configuration options passed to the WPObjectType when instantiating a new type
+* @param Object $this The instance of the WPObjectType class
+*/
+do_action( 'graphql_wp_object_type', $config, $this );
+```
+
 ## `graphql_generate_schema`
 ```php
 /**
