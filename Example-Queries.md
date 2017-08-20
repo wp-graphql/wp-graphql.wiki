@@ -1,7 +1,6 @@
-Here's some example queries to get you going with experimenting. You can simply copy and paste these into the GraphiQL 
-query inspector and you'll receive a response of data in the same shape as the request. There's also a video walkthrough 
-of GraphQL queries using WPGraphQL here: 
-<a href="https://www.wpgraphql.com/2017/02/17/intro-to-wpgraphql-queries/">https://www.wpgraphql.com/2017/02/17/intro-to-wpgraphql-queries/</a>
+Here's some example queries to get you going with experimenting. 
+
+Try pasting these queries into the GraphiQL and you'll receive a response of data in the same shape as the request. There's also a video walkthrough of GraphQL queries using WPGraphQL here: <a href="https://www.wpgraphql.com/2017/02/17/intro-to-wpgraphql-queries/">https://www.wpgraphql.com/2017/02/17/intro-to-wpgraphql-queries/</a>
 
 #### Get a list of posts:
 ```
