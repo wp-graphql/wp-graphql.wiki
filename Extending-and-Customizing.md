@@ -86,3 +86,16 @@ add_action( 'init', function() {
 	]);
 } );
 ```
+
+### Add Capability Checks to Fields
+```php
+add_filter( 'graphql_root_queries', function( $fields ) {
+	$defaultResolver = $fields['generalSettings']['resolve'];
+	if ( current_user_can( 'eat_potato_chips' ) ) {
+		$fields['generalSettings']['resolve'] = $defaultResolver;
+	} else {
+		$fields['generalSettings']['resolve'] = function() { throw new \Exception( 'You cannot do this brotato chip!' ); };
+	}
+	return $fields;
+} );
+```
