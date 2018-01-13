@@ -11,7 +11,7 @@ Four attributes are used to add a field
 * A `resolve` containing a callback (the current node object is available as the method parameter).
 
 ```php
-add_action( 'graphql_root_queries', function( $fields ) {
+add_action( 'graphql_post_fields', function( $fields ) {
 	$fields['social_stats'] = [
 		'type' => \WPGraphQL\Types::string(),
 		'description' => __( 'A JSON string containing share counts from FB, Twitter, etc' ),
